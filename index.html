@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Hope, Grow Future - Jamuna Foundation</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <!-- ----------------- swiper js ------------- -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="/others/style.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav_container">
+            <a href="#" style="font-family:'Lobster', cursive; font-size:36px;">Jamuna<span style="color:#66bb6a">Foundation</span></a>
+            <ul class="nav_menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#impact">Our Impact</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#volunteer">Get Involved</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="open_menu-btn"><i class="uil uil-bars"></i></button>
+            <button id="close_menu-btn"><i class="uil uil-multiply"></i></button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home">
+        <div class="container header_container">
+            <div class="header_left">
+                <h1>Plant Hope, Grow Future 🌱</h1>
+                <p>
+                    Join our mission to plant 10,000 trees this year and create a greener, healthier planet for future generations. Every tree counts, every action matters in building a sustainable tomorrow.
+                </p>
+                <a href="#programs" class="btn btn-pry">🌳 Start Planting</a>
+            </div>
+            <div class="header_right">
+                <div class="header_right-image">
+                    <!-- Tree illustration SVG -->
+                    <svg viewBox="0 0 400 300" style="width: 100%; height: auto;">
+                        <defs>
+                            <linearGradient id="treeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4caf50;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#2e7d32;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Tree trunk -->
+                        <rect x="185" y="200" width="30" height="80" fill="#8d6e63" rx="5"/>
+                        <!-- Tree crown -->
+                        <circle cx="200" cy="180" r="60" fill="url(#treeGradient)" opacity="0.9"/>
+                        <circle cx="170" cy="160" r="45" fill="url(#treeGradient)" opacity="0.8"/>
+                        <circle cx="230" cy="160" r="45" fill="url(#treeGradient)" opacity="0.8"/>
+                        <circle cx="200" cy="140" r="35" fill="#66bb6a" opacity="0.9"/>
+                        <!-- Ground -->
+                        <ellipse cx="200" cy="285" rx="80" ry="10" fill="#8d6e63" opacity="0.3"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- IMPACT STATISTICS SECTION -->
+    <section class="categories" id="impact">
+        <div class="container catergories_container">
+            <div class="left_categories">
+                <h1>Our Environmental Impact</h1>
+                <p>
+                    Through the dedication of our volunteers and supporters, we've achieved remarkable milestones in environmental conservation. See how your contribution joins thousands of others in creating lasting positive change for our planet.
+                </p>
+                <a href="#volunteer" class="btn">Join Our Mission</a>
+            </div>
+            <div class="right_categories">
+                <article class="category">
+                    <span class="category_icon"><i class="uil uil-trees"></i></span>
+                    <h5>8,547 Trees Planted</h5>
+                    <p>Native species planted across 42 communities, creating green corridors and improving air quality.</p>
+                </article>
+                <article class="category">
+                    <span class="category_icon"><i class="uil uil-wind"></i></span>
+                    <h5>125 Tons CO₂ Reduced</h5>
+                    <p>Annual carbon dioxide absorption by our planted trees, contributing to climate change mitigation.</p>
+                </article>
+                <article class="category">
+                    <span class="category_icon"><i class="uil uil-home"></i></span>
+                    <h5>42 Communities</h5>
+                    <p>Rural and urban areas transformed through our tree plantation and environmental awareness programs.</p>
+                </article>
+                <article class="category">
+                    <span class="category_icon"><i class="uil uil-users-alt"></i></span>
+                    <h5>2,350 Volunteers</h5>
+                    <p>Passionate environmental champions actively participating in our tree plantation campaigns.</p>
+                </article>
+                <article class="category">
+                    <span class="category_icon"><i class="uil uil-heartbeat"></i></span>
+                    <h5>95% Survival Rate</h5>
+                    <p>Exceptional care and monitoring ensure our planted trees grow healthy and strong for decades.</p>
+                </article>
+                <article class="category">
+                    <span class="category_icon"><i class="uil uil-award"></i></span>
+                    <h5>5 Awards Won</h5>
+                    <p>Recognition for outstanding environmental conservation efforts and community impact initiatives.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMS SECTION -->
+    <section class="courses" id="programs">
+        <h2>Our Tree Plantation Programs</h2>
+        <div class="container courses_container">
+            <article class="course">
+                <div class="course_image">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 200px; background: linear-gradient(135deg, #4caf50, #66bb6a);">
+                        <circle cx="150" cy="120" r="40" fill="#2e7d32" opacity="0.8"/>
+                        <circle cx="120" cy="100" r="30" fill="#388e3c" opacity="0.7"/>
+                        <circle cx="180" cy="100" r="30" fill="#388e3c" opacity="0.7"/>
+                        <rect x="140" y="140" width="20" height="40" fill="#8d6e63"/>
+                        <text x="150" y="190" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Urban Greening</text>
+                    </svg>
+                </div>
+                <div class="course_info">
+                    <h4>Urban Forest Initiative</h4>
+                    <p>Transform cityscapes with strategic tree plantation in urban areas. Focus on air purification, temperature regulation, and creating green spaces for communities to enjoy and thrive.</p>
+                    <a href="#volunteer" class="btn btn-pry">Join Program</a>
+                </div>
+            </article>
+            <article class="course">
+                <div class="course_image">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 200px; background: linear-gradient(135deg, #66bb6a, #81c784);">
+                        <g transform="translate(50, 50)">
+                            <circle cx="50" cy="50" r="25" fill="#2e7d32" opacity="0.8"/>
+                            <circle cx="100" cy="40" r="30" fill="#388e3c" opacity="0.7"/>
+                            <circle cx="150" cy="50" r="25" fill="#4caf50" opacity="0.9"/>
+                            <rect x="45" y="70" width="10" height="20" fill="#8d6e63"/>
+                            <rect x="95" y="65" width="10" height="25" fill="#8d6e63"/>
+                            <rect x="145" y="70" width="10" height="20" fill="#8d6e63"/>
+                        </g>
+                        <text x="150" y="190" text-anchor="middle" fill="white" font-size="14" font-weight="bold">School Program</text>
+                    </svg>
+                </div>
+                <div class="course_info">
+                    <h4>Schools & Education</h4>
+                    <p>Engage young minds through educational tree planting programs. Students learn environmental responsibility while actively participating in creating greener school environments.</p>
+                    <a href="#volunteer" class="btn btn-pry">Join Program</a>
+                </div>
+            </article>
+            <article class="course">
+                <div class="course_image">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 200px; background: linear-gradient(135deg, #81c784, #a5d6a7);">
+                        <g transform="translate(30, 30)">
+                            <!-- Multiple trees representing forest -->
+                            <circle cx="40" cy="80" r="20" fill="#1b5e20" opacity="0.9"/>
+                            <circle cx="80" cy="70" r="25" fill="#2e7d32" opacity="0.8"/>
+                            <circle cx="120" cy="80" r="20" fill="#388e3c" opacity="0.8"/>
+                            <circle cx="160" cy="75" r="22" fill="#4caf50" opacity="0.7"/>
+                            <circle cx="200" cy="80" r="18" fill="#66bb6a" opacity="0.8"/>
+                            <!-- Trunks -->
+                            <rect x="35" y="95" width="10" height="20" fill="#8d6e63"/>
+                            <rect x="75" y="90" width="10" height="25" fill="#8d6e63"/>
+                            <rect x="115" y="95" width="10" height="20" fill="#8d6e63"/>
+                            <rect x="155" y="92" width="10" height="23" fill="#8d6e63"/>
+                            <rect x="195" y="95" width="10" height="20" fill="#8d6e63"/>
+                        </g>
+                        <text x="150" y="190" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Forest Restoration</text>
+                    </svg>
+                </div>
+                <div class="course_info">
+                    <h4>Forest Restoration</h4>
+                    <p>Large-scale reforestation projects to restore damaged ecosystems. Focus on biodiversity conservation, watershed protection, and creating sustainable forest communities.</p>
+                    <a href="#volunteer" class="btn btn-pry">Join Program</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faqs">
+        <div class="faqs_container container">
+            <article class="faq">
+                <div class="faq_icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="Q_A">
+                    <h4>How much does it cost to plant one tree?</h4>
+                    <p>
+                        Each tree costs just $5 to plant, which includes the sapling, planting, and one year of care and monitoring. Your contribution directly supports local communities and environmental restoration.
+                    </p>
+                </div>
+            </article>
+            <article class="faq">
+                <div class="faq_icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="Q_A">
+                    <h4>What types of trees do you plant?</h4>
+                    <p>
+                        We plant native species suited to each local environment. This includes fruit trees, hardwood species, and fast-growing trees that provide immediate environmental benefits while supporting local ecosystems.
+                    </p>
+                </div>
+            </article>
+            <article class="faq">
+                <div class="faq_icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="Q_A">
+                    <h4>How can I track the trees I sponsor?</h4>
+                    <p>
+                        We provide GPS coordinates and regular photo updates of your sponsored trees. You'll receive progress reports showing how your trees are growing and the environmental impact they're creating.
+                    </p>
+                </div>
+            </article>
+            <article class="faq">
+                <div class="faq_icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="Q_A">
+                    <h4>Can I volunteer for tree planting events?</h4>
+                    <p>
+                        Absolutely! We organize monthly tree planting events across different locations. Volunteers receive training, tools, and refreshments. It's a great way to make a direct environmental impact.
+                    </p>
+                </div>
+            </article>
+            <article class="faq">
+                <div class="faq_icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="Q_A">
+                    <h4>What is the survival rate of planted trees?</h4>
+                    <p>
+                        Our trees have a 95% survival rate thanks to careful species selection, proper planting techniques, and ongoing care. We provide water, fertilizer, and protection for the first critical year.
+                    </p>
+                </div>
+            </article>
+            <article class="faq">
+                <div class="faq_icon">
+                    <i class="uil uil-plus"></i>
+                </div>
+                <div class="Q_A">
+                    <h4>How do tree plantations help climate change?</h4>
+                    <p>
+                        Trees absorb CO₂, release oxygen, regulate temperature, prevent soil erosion, and support biodiversity. A mature tree can absorb 22kg of CO₂ annually, making tree plantation one of the most effective climate solutions.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="container test_container mySwiper" id="volunteer">
+        <h2>Volunteer Testimonials</h2>
+        <div class="swiper-wrapper">
+            <article class="test swiper-slide">
+                <div class="atvatar">
+                    <svg viewBox="0 0 100 100" style="width: 100%; height: 100%; background: #4caf50;">
+                        <circle cx="50" cy="35" r="20" fill="white"/>
+                        <circle cx="50" cy="75" r="30" fill="white"/>
+                    </svg>
+                </div>
+                <div class="test_info">
+                    <h5>Fatema Rahman</h5>
+                    <small>Environmental Volunteer</small>
+                </div>
+                <div class="test_body">
+                    <p>Participating in Jamuna Foundation's tree plantation drive was incredibly fulfilling. Seeing our community transform with green spaces and knowing I contributed to a healthier environment motivates me to continue volunteering.</p>
+                </div>
+            </article>
+            <article class="test swiper-slide">
+                <div class="atvatar">
+                    <svg viewBox="0 0 100 100" style="width: 100%; height: 100%; background: #66bb6a;">
+                        <circle cx="50" cy="35" r="20" fill="white"/>
+                        <circle cx="50" cy="75" r="30" fill="white"/>
+                    </svg>
+                </div>
+                <div class="test_info">
+                    <h5>Ahmed Hassan</h5>
+                    <small>Community Leader</small>
+                </div>
+                <div class="test_body">
+                    <p>The foundation's approach to tree plantation is remarkable. They don't just plant trees; they educate communities, ensure proper care, and create lasting environmental impact. Proud to be part of this mission.</p>
+                </div>
+            </article>
+            <article class="test swiper-slide">
+                <div class="atvatar">
+                    <svg viewBox="0 0 100 100" style="width: 100%; height: 100%; background: #81c784;">
+                        <circle cx="50" cy="35" r="20" fill="white"/>
+                        <circle cx="50" cy="75" r="30" fill="white"/>
+                    </svg>
+                </div>
+                <div class="test_info">
+                    <h5>Nasir Uddin</h5>
+                    <small>Student Volunteer</small>
+                </div>
+                <div class="test_body">
+                    <p>As a university student, joining tree plantation events has been eye-opening. It's amazing how a simple act like planting a tree can have such profound environmental and social impact in our communities.</p>
+                </div>
+            </article>
+            <article class="test swiper-slide">
+                <div class="atvatar">
+                    <svg viewBox="0 0 100 100" style="width: 100%; height: 100%; background: #a5d6a7;">
+                        <circle cx="50" cy="35" r="20" fill="white"/>
+                        <circle cx="50" cy="75" r="30" fill="white"/>
+                    </svg>
+                </div>
+                <div class="test_info">
+                    <h5>Rashida Begum</h5>
+                    <small>Teacher & Volunteer</small>
+                </div>
+                <div class="test_body">
+                    <p>Bringing my students to participate in tree planting has been educational for everyone. They learn environmental responsibility while contributing to a greener future. Jamuna Foundation makes this experience meaningful.</p>
+                </div>
+            </article>
+        </div>
+        <div class="swiper-pagination"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="container footer_container">
+            <div class="footer1">
+                <a href="#" style="font-family:'Lobster', cursive; font-size:36px;">Jamuna<span style="color:#81c784">Foundation</span></a>
+                <p>Dedicated to environmental conservation and community development through sustainable tree plantation initiatives and grassroots environmental action across Bangladesh.</p>
+            </div>
+            <div class="footer2">
+                <h4>Quick Links</h4>
+                <ul class="permalink">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#impact">Our Impact</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#volunteer">Get Involved</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer3">
+                <h4>Programs</h4>
+                <ul class="privacy">
+                    <li><a href="#">Urban Forest Initiative</a></li>
+                    <li><a href="#">School Tree Programs</a></li>
+                    <li><a href="#">Forest Restoration</a></li>
+                    <li><a href="#">Community Gardens</a></li>
+                </ul>
+            </div>
+            <div class="footer4">
+                <h4>Contact Us</h4>
+                <div>
+                    <p>📞 +880-XXX-XXXX</p>
+                    <p>✉️ info@jamunafoundation.org</p>
+                    <p>📍 Dhaka, Bangladesh</p>
+                </div>
+                <div class="footer_socials">
+                    <ul>
+                        <li><a href="#"><i class="uil uil-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="uil uil-whatsapp"></i></a></li>
+                        <li><a href="#"><i class="uil uil-linkedin"></i></a></li>
+                        <li><a href="#"><i class="uil uil-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <small>&copy; 2025 Jamuna Foundation | Making Bangladesh greener, one tree at a time</small>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+        // Scroll effect for navigation
+        window.addEventListener('scroll', () => {
+            document.querySelector('nav').classList.toggle('window-scroll', window.scrollY > 1);
+        });
+
+        // FAQ Toggle functionality
+        const faqs = document.querySelectorAll('.faq');
+        faqs.forEach(faq => {
+            faq.addEventListener('click', () => {
+                faq.classList.toggle('open');
+                const icon = faq.querySelector('.faq_icon i');
+                if (icon.className === "uil uil-plus") {
+                    icon.className = "uil uil-minus";
+                } else {
+                    icon.className = "uil uil-plus";
+                }
+            });
+        });
+
+        // Swiper initialization
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 30,
+            centeredSlides: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            loop: true,
+        });
+
+        // Mobile menu functionality
+        const menu = document.querySelector(".nav_menu");
+        const menuBtn = document.querySelector("#open_menu-btn");
+        const closeBtn = document.querySelector("#close_menu-btn");
+
+        menuBtn.addEventListener('click', () => {
+            menu.style.display = "flex";
+            closeBtn.style.display = "inline-block";
+            menuBtn.style.display = "none";
+        });
+
+        closeBtn.addEventListener('click', () => {
+            menu.style.display = "none";
+            closeBtn.style.display = "none";
+            menuBtn.style.display = "inline-block";
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+</head>
+</html>
